@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity7">
+
+
+    <TextView
+
+        android:id="@+id/activity_main4_hyperlink1"
+        android:layout_width="367dp"
+        android:layout_height="56dp"
+        android:layout_x="13dp"
+        android:layout_y="9dp"
+        android:text="@string/hyperlink1" />
+
+    <TextView
+        android:id="@+id/activity_main4_hyperlink2"
+        android:layout_width="wrap_content"
+        android:layout_height="61dp"
+        android:layout_x="12dp"
+        android:layout_y="77dp"
+        android:text="@string/hyperlink2" />
+
+    <TextView
+        android:id="@+id/activity_main4_hyperlink3"
+        android:layout_width="366dp"
+        android:layout_height="61dp"
+        android:layout_x="14dp"
+        android:layout_y="158dp"
+        android:text="@string/hyperlink3" />
+
+    <TextView
+        android:id="@+id/activity_main4_hyperlink4"
+        android:layout_width="369dp"
+        android:layout_height="56dp"
+        android:layout_x="13dp"
+        android:layout_y="236dp"
+        android:text="@string/hyperlink4" />
+
+    <TextView
+        android:id="@+id/activity_main4_hyperlink5"
+        android:layout_width="367dp"
+        android:layout_height="62dp"
+        android:layout_x="13dp"
+        android:layout_y="301dp"
+        android:text="@string/hyperlink5" />
+
+    <TextView
+        android:id="@+id/activity_main4_hyperlink6"
+        android:layout_width="361dp"
+        android:layout_height="60dp"
+        android:layout_x="17dp"
+        android:layout_y="376dp"
+        android:text="@string/hyperlink6" />
+
+    <TextView
+        android:id="@+id/activity_main4_hyperlink7"
+        android:layout_width="359dp"
+        android:layout_height="56dp"
+        android:layout_x="17dp"
+        android:layout_y="453dp"
+        android:text="@string/hyperlink7" />
+
+    <TextView
+        android:id="@+id/activity_main4_hyperlink8"
+        android:layout_width="353dp"
+        android:layout_height="58dp"
+        android:layout_x="21dp"
+        android:layout_y="528dp"
+        android:text="@string/hyperlink8" />
+
+    <TextView
+        android:id="@+id/activity_main4_hyperlink9"
+        android:layout_width="348dp"
+        android:layout_height="57dp"
+        android:layout_x="25dp"
+        android:layout_y="604dp"
+        android:text="@string/hyperlink9" />
+
+    <TextView
+        android:id="@+id/activity_main4_hyperlink10"
+        android:layout_width="344dp"
+        android:layout_height="48dp"
+        android:layout_x="25dp"
+        android:layout_y="676dp"
+        android:text="@string/hyperlink10" />
+
+</AbsoluteLayout>

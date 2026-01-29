@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Derm</string>
+    <string name="s1">dermetology detection</string>
+    <string name="s2">Scan/Upload</string>
+    <string name="s3">FirstAid</string>
+    <string name="s4"> SymptomChekar</string>
+    <string name="s5">HomeRamedies</string>
+    <string name="s6">Hospitals</string>
+    <string name="s7">Change Language</string>
+    <string name="s8">Dermatology Detection and Advsisor System</string>
+    <string name="s9">View Tip</string>
+    <string name="s10">Choose Image</string>
+    <string name="s11">Take Photo</string>
+    <string name="s12">Prediction Result: </string>
+    <string name="s13">Show Disease Details </string>
+    <string name="s14">Dermatology First Aid </string>
+    <string name="s15">Disease Name </string>
+    <string name="s18">Description </string>
+    <string name="s19">Symptoms </string>
+    <string name="s20">Treatment </string>
+    <string name="s21">Generate PDF </string>
+    <string name="s22">Back </string>
+
+
+    <string-array name="first_aid_items">
+        <item>Burns</item>
+        <item>Cuts and Scrapes</item>
+        <item>Rashes</item>
+        <item>Insect Bites</item>
+        <item>Sunburn</item>
+
+    </string-array>
+
+
+    <string name="app1_name">Hospitals in Ajara</string>
+
+    <string name="hyperlink1"><a href="https://maps.app.goo.gl/WDsFGQYcBDfhdRyP7">Aajra Hospital</a></string>
+    <string name="hyperlink2"><a href="https://maps.app.goo.gl/zPABc5EWABQPMerB9"> Radhanagari Hospital</a> </string>
+    <string name="hyperlink3"><a href="https://maps.app.goo.gl/adF7Qi3sBLX5uHQd9"> Chandgad Hospital</a> </string>
+    <string name="hyperlink4"><a href="https://maps.app.goo.gl/3jxRY4QqnyTSVeyR6"> Radhangari Hospital</a> </string>
+    <string name="hyperlink5"><a href="https://maps.app.goo.gl/zsKSqT2BEjzqxx2r7"> Gadhinglaj Hospital</a> </string>
+    <string name="hyperlink6"><a href="https://maps.app.goo.gl/2VDj3C2HNGjw5SeVA"> Gaganbavda Hospital</a> </string>
+    <string name="hyperlink7"><a href="https://maps.app.goo.gl/kMfzFjBjfsW7a4GC9"> Kagal Hospital</a> </string>
+    <string name="hyperlink8"><a href="https://maps.app.goo.gl/qUH7auFnarD3toNu9"> Hathkangale Hospital</a> </string>
+    <string name="hyperlink9"><a href="https://maps.app.goo.gl/y1EPaXUHzmmDowscA"> Shahuwadi Hospital</a> </string>
+    <string name="hyperlink10"><a href="https://maps.app.goo.gl/xiUMUGUhNefWkcme7"> Panhala Hospital</a> </string>
+    <string name="s16">Dermatology Detection and Advsisor System</string>
+
+
+</resources>

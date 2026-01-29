@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">चमड़ा</string>
+    <string name="s1">त्वचाविज्ञान का पता लगाना</string>
+    <string name="s6">अस्पताल</string>
+    <string name="s3">प्राथमिक चिकित्सा</string>
+    <string name="s4">लक्षण जांचकर्ता</string>
+    <string name="s5">घरेलू उपचार</string>
+    <string name="s2">स्कैन</string>
+    <string name="s8">त्वचाविज्ञान जांच और सलाहकार प्रणाली</string>
+    <string name="s9">टिप देखें</string>
+    <string name="s10">छवि चुनें</string>
+    <string name="s11">फोटो लो</string>
+    <string name="s12">भविष्यवाणी परिणाम:</string>
+    <string name="s13">रोग विवरण दिखाएँ</string>
+
+    <string-array name="first_aid_items">
+        <item>जलने पर</item>
+        <item>कट और खरोंच</item>
+        <item>चकत्ते</item>
+        <item>कीड़े के काटने</item>
+        <item>धूप में जलना</item>
+    </string-array>
+    <string name="s14">त्वचाविज्ञान प्राथमिक चिकित्सा</string>
+    <string name="s15">रोग का नाम</string>
+    <string name="s16">त्वचाविज्ञान जांच और सलाहकार प्रणाली</string>
+    <string name="s17">रोग का नाम :</string>
+    <string name="s18">विवरण</string>
+    <string name="s19">लक्षण</string>
+    <string name="s20">इलाज</string>
+    <string name="s21">पीडीएफ जनरेट करें</string>
+    <string name="s22">पीछे</string>
+</resources>

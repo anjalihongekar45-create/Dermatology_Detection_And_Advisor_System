@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="16dp"
+    tools:context=".MainActivity2">
+
+
+    <Button
+        android:id="@+id/changeLanguage"
+        android:layout_width="119dp"
+        android:layout_height="wrap_content"
+        android:layout_x="-3dp"
+        android:layout_y="-17dp"
+        android:background="@drawable/button_background"
+        android:padding="10dp"
+        android:text="@string/s7" />
+
+    <ImageButton
+        android:id="@+id/ScanUpload"
+        android:layout_width="136dp"
+        android:layout_height="128dp"
+        android:layout_x="23dp"
+        android:layout_y="75dp"
+        app:srcCompat="@drawable/scan" />
+
+    <ImageButton
+        android:id="@+id/FirstAid"
+        android:layout_width="136dp"
+        android:layout_height="150dp"
+        android:layout_x="185dp"
+        android:layout_y="66dp"
+        app:srcCompat="@drawable/i1" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="102dp"
+        android:layout_height="wrap_content"
+        android:layout_x="56dp"
+        android:layout_y="213dp"
+        android:text="@string/s2"
+        android:textColor="@color/black"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="67dp"
+        android:layout_height="wrap_content"
+        android:layout_x="231dp"
+        android:layout_y="221dp"
+        android:text="@string/s3"
+        android:textColor="@color/black"
+        android:textStyle="bold" />
+
+    <ImageButton
+        android:id="@+id/SymptomChekar"
+        android:layout_width="136dp"
+        android:layout_height="148dp"
+        android:layout_x="30dp"
+        android:layout_y="267dp"
+        app:srcCompat="@drawable/symptomscanner" />
+
+    <ImageButton
+        android:id="@+id/Reamidease"
+        android:layout_width="136dp"
+        android:layout_height="150dp"
+        android:layout_x="200dp"
+        android:layout_y="263dp"
+        app:srcCompat="@drawable/remediase"/>
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="56dp"
+        android:layout_y="414dp"
+        android:text="@string/s4"
+        android:textColor="@color/black"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="234dp"
+        android:layout_y="420dp"
+        android:text="@string/s5"
+        android:textColor="@color/black"
+        android:textStyle="bold" />
+
+    <ImageButton
+        android:id="@+id/Location"
+        android:layout_width="136dp"
+        android:layout_height="150dp"
+        android:layout_x="118dp"
+        android:layout_y="440dp"
+        app:srcCompat="@drawable/location" />
+
+    <TextView
+        android:id="@+id/textView6"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:layout_x="169dp"
+        android:layout_y="597dp"
+        android:text="@string/s6"
+        android:textColor="@color/black"
+        android:textStyle="bold" />
+
+</AbsoluteLayout>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0E0E0E"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="302dp"
+        android:layout_height="242dp"
+        android:layout_x="39dp"
+        android:layout_y="178dp"
+        app:srcCompat="@drawable/logo1"
+        tools:layout_editor_absoluteX="42dp"
+        tools:layout_editor_absoluteY="71dp" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="370dp"
+        android:layout_height="144dp"
+        android:layout_x="11dp"
+        android:layout_y="446dp"
+        android:text="@string/s1"
+        android:textColor="#C13E34"
+        android:textSize="34sp"
+        android:textStyle="bold" />
+</AbsoluteLayout>

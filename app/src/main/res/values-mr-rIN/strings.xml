@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">"त्वचा "</string>
+    <string name="s1">त्वचारोग तपासणी</string>
+    <string name="s6">रुग्णालये</string>
+    <string name="s2">अपलोड करा</string>
+    <string name="s3">प्रथमोपचार</string>
+    <string name="s4">लक्षण तपासणारा</string>
+    <string name="s5">घरगुती उपचार</string>
+    <string name="s8">त्वचाविज्ञान शोध आणि सल्लागार प्रणाली</string>
+    <string name="s9">टीप पहा</string>
+    <string name="s10">प्रतिमा निवडा</string>
+    <string name="s11">फोटो घ्या</string>
+    <string name="s12">अंदाज परिणाम:</string>
+    <string name="s13">रोग तपशील दर्शवा</string>
+    <string-array name="first_aid_items">
+        <item>चटके</item> <!-- Burns -->
+        <item>कट्स आणि ओरखडे</item> <!-- Cuts and Scrapes -->
+        <item>चकत्या</item> <!-- Rashes -->
+        <item>कीटक चावे</item> <!-- Insect Bites -->
+        <item>सनबर्न</item> <!-- Sunburn -->
+    </string-array>
+    <string name="s14">त्वचारोग प्रथमोपचार</string>
+    <string name="s15">रोगाचे नाव</string>
+    <string name="s16">त्वचाविज्ञान शोध आणि सल्लागार प्रणाली</string>
+    <string name="s17">रोगाचे नाव:</string>
+    <string name="s18">वर्णन</string>
+    <string name="s19">लक्षणे</string>
+    <string name="s20">उपचार</string>
+    <string name="s21">PDF व्युत्पन्न करा</string>
+    <string name="s22">मागे</string>
+</resources>

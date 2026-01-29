@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Derm</string>
+    <string name="s1">dermetology detection</string>
+    <string name="s2">Scan/Upload</string>
+    <string name="s3">FirstAid</string>
+    <string name="s4">" SymptomChekar"</string>
+    <string name="s5">HomeRamedies</string>
+    <string name="s6">Hospitals</string>
+    <string name="s8">Dermatology Detection and Advsisor System</string>
+    <string name="s9">View Tip</string>
+    <string name="s10">Choose Image</string>
+    <string name="s11">Take Photo</string>
+    <string name="s12">"Prediction Result: "</string>
+    <string name="s13">"Show Disease Details "</string>
+    <string-array name="first_aid_items">
+        <item>Burns</item>
+        <item>Cuts and Scrapes</item>
+        <item>Rashes</item>
+        <item>Insect Bites</item>
+        <item>Sunburn</item>
+
+    </string-array>
+    <string name="s14">"Dermatology First Aid "</string>
+    <string name="s15">"Disease Name "</string>
+    <string name="s16">Dermatology Detection and Advsisor System</string>
+    <string name="s17">Disease Name :</string>
+    <string name="s18">"Description "</string>
+    <string name="s19">"Symptoms "</string>
+    <string name="s20">"Treatment "</string>
+    <string name="s21">"Generate PDF "</string>
+    <string name="s22">"Back "</string>
+
+</resources>

@@ -1,0 +1,296 @@
+{
+  "Acne": {
+    "description": "Acne is a skin condition that occurs when hair follicles are clogged with oil and dead skin cells.",
+    "symptoms": [
+      "Pimples",
+      "Blackheads",
+      "Whiteheads",
+      "Cysts"
+    ],
+    "treatment": [
+      "Topical treatments (e.g., benzoyl peroxide, salicylic acid)",
+      "Antibiotics",
+      "Hormonal treatments"
+    ]
+  },
+  "Atopic Dermatitis": {
+    "description": "Atopic dermatitis is a chronic inflammatory skin condition characterized by itchy, red skin.",
+    "symptoms": [
+      "Itchy skin",
+      "Dry skin",
+      "Red patches"
+    ],
+    "treatment": [
+      "Topical corticosteroids",
+      "Moisturizers",
+      "Antihistamines"
+    ]
+  },
+  "Basal Cell Carcinoma": {
+    "description": "Basal cell carcinoma is a type of skin cancer that originates from basal cells in the epidermis.",
+    "symptoms": [
+      "Pearly or waxy bump",
+      "Flat, scaly, or reddish patch",
+      "Bleeding or scabbing lesions"
+    ],
+    "treatment": [
+      "Surgical removal",
+      "Cryotherapy",
+      "Topical treatments"
+    ]
+  },
+  "Contact Dermatitis": {
+    "description": "Contact dermatitis is an itchy rash caused by direct contact with irritants or allergens.",
+    "symptoms": [
+      "Red, inflamed skin",
+      "Blisters or bumps",
+      "Itching and swelling"
+    ],
+    "treatment": [
+      "Topical corticosteroids",
+      "Avoiding irritants",
+      "Antihistamines"
+    ]
+  },
+  "Eczema": {
+    "description": "Eczema is a condition that makes the skin red, inflamed, and itchy.",
+    "symptoms": [
+      "Red, itchy skin",
+      "Dry patches",
+      "Thickened skin"
+    ],
+    "treatment": [
+      "Topical steroids",
+      "Moisturizers",
+      "Avoiding triggers"
+    ]
+  },
+  "Hives": {
+    "description": "Hives are raised, itchy welts that appear as a result of an allergic reaction.",
+    "symptoms": [
+      "Red, raised welts",
+      "Itching",
+      "Swelling"
+    ],
+    "treatment": [
+      "Antihistamines",
+      "Corticosteroids",
+      "Avoiding triggers"
+    ]
+  },
+  "Impetigo": {
+    "description": "Impetigo is a bacterial skin infection that causes sores to develop on the skin.",
+    "symptoms": [
+      "Red sores or blisters",
+      "Crusting or oozing lesions",
+      "Itching or tenderness"
+    ],
+    "treatment": [
+      "Antibiotics (topical or oral)",
+      "Good hygiene"
+    ]
+  },
+  "Melanoma": {
+    "description": "Melanoma is a type of skin cancer that develops from pigment-producing cells.",
+    "symptoms": [
+      "A new mole or change in an existing mole",
+      "Itchy or bleeding mole",
+      "Irregularly shaped mole"
+    ],
+    "treatment": [
+      "Surgical removal",
+      "Chemotherapy",
+      "Immunotherapy"
+    ]
+  },
+  "Psoriasis": {
+    "description": "Psoriasis is a chronic autoimmune condition that leads to the rapid growth of skin cells.",
+    "symptoms": [
+      "Red, scaly patches",
+      "Itching",
+      "Cracked skin"
+    ],
+    "treatment": [
+      "Topical corticosteroids",
+      "Light therapy",
+      "Systemic medications"
+    ]
+  },
+  "Ringworm": {
+    "description": "Ringworm is a fungal infection that creates ring-shaped, red patches on the skin.",
+    "symptoms": [
+      "Ring-shaped rash",
+      "Itching",
+      "Red, inflamed skin"
+    ],
+    "treatment": [
+      "Antifungal creams or ointments",
+      "Oral antifungal medications"
+    ]
+  },
+  "Rosacea": {
+    "description": "Rosacea is a chronic skin condition that causes redness and visible blood vessels, primarily on the face.",
+    "symptoms": [
+      "Red, inflamed skin",
+      "Visible blood vessels",
+      "Pimples"
+    ],
+    "treatment": [
+      "Topical treatments (e.g., metronidazole)",
+      "Laser therapy",
+      "Avoiding triggers"
+    ]
+  },
+  "Shingles": {
+    "description": "Shingles is a painful rash caused by the reactivation of the varicella-zoster virus (chickenpox).",
+    "symptoms": [
+      "Painful, blistering rash",
+      "Burning or tingling sensations",
+      "Fever"
+    ],
+    "treatment": [
+      "Antiviral medications",
+      "Pain relievers",
+      "Corticosteroids"
+    ]
+  },
+  "Squamous Cell Carcinoma": {
+    "description": "Squamous cell carcinoma is a type of skin cancer that originates from squamous cells in the epidermis.",
+    "symptoms": [
+      "Red or pink scaly patch",
+      "Ulcer or open wound",
+      "Bleeding or scabbing"
+    ],
+    "treatment": [
+      "Surgical removal",
+      "Cryotherapy",
+      "Radiation therapy"
+    ]
+  },
+  "Tinea": {
+    "description": "Tinea refers to a group of fungal infections that affect the skin, hair, or nails.",
+    "symptoms": [
+      "Itchy red patches",
+      "Ring-shaped lesions",
+      "Scaly, flaky skin"
+    ],
+    "treatment": [
+      "Topical antifungal treatments",
+      "Oral antifungal medications"
+    ]
+  },
+  "Vitiligo": {
+    "description": "Vitiligo is a skin condition that causes loss of pigment, resulting in white patches of skin.",
+    "symptoms": [
+      "White patches of skin",
+      "Loss of pigment in the hair and eyes"
+    ],
+    "treatment": [
+      "Topical corticosteroids",
+      "Light therapy",
+      "Skin grafts"
+    ]
+  },
+  "Warts": {
+    "description": "Warts are small, hard growths caused by the human papillomavirus (HPV).",
+    "symptoms": [
+      "Small, raised bumps",
+      "Rough or grainy texture",
+      "Can be flesh-colored or darker"
+    ],
+    "treatment": [
+      "Salicylic acid treatments",
+      "Cryotherapy",
+      "Laser removal"
+    ]
+  },
+  "Alopecia": {
+    "description": "Alopecia is a condition that causes hair loss, often in small, round patches.",
+    "symptoms": [
+      "Bald patches on the scalp or other areas",
+      "Thin or broken hair"
+    ],
+    "treatment": [
+      "Corticosteroid injections",
+      "Topical immunotherapy",
+      "Hair transplant surgery"
+    ]
+  },
+  "Actinic Keratosis": {
+    "description": "Actinic keratosis is a precancerous condition that causes rough, scaly patches on the skin.",
+    "symptoms": [
+      "Dry, scaly patches",
+      "Red or pink skin",
+      "Itching or tenderness"
+    ],
+    "treatment": [
+      "Cryotherapy",
+      "Topical chemotherapy",
+      "Laser treatment"
+    ]
+  },
+  "Candidiasis": {
+    "description": "Candidiasis is a fungal infection caused by the overgrowth of Candida species.",
+    "symptoms": [
+      "Red, itchy rash",
+      "White patches on the skin",
+      "Pain during urination (in genital area)"
+    ],
+    "treatment": [
+      "Antifungal creams or ointments",
+      "Oral antifungal medications"
+    ]
+  },
+  "Lupus": {
+    "description": "Lupus is an autoimmune disease that can cause inflammation of the skin, joints, and other organs.",
+    "symptoms": [
+      "Butterfly-shaped rash across the nose and cheeks",
+      "Red, scaly patches",
+      "Photosensitivity"
+    ],
+    "treatment": [
+      "Immunosuppressive medications",
+      "Corticosteroids",
+      "Antimalarial drugs"
+    ]
+  },
+  "Lichen Planus": {
+    "description": "Lichen planus is a condition that causes purple, itchy bumps on the skin.",
+    "symptoms": [
+      "Purple, flat-topped bumps",
+      "Itching",
+      "White streaks in the mouth"
+    ],
+    "treatment": [
+      "Topical corticosteroids",
+      "Antihistamines",
+      "Oral medications"
+    ]
+  },
+  "Scabies": {
+    "description": "Scabies is an infestation of the skin caused by a mite that burrows into the skin.",
+    "symptoms": [
+      "Intense itching",
+      "Red, pimple-like rashes",
+      "Scales and sores"
+    ],
+    "treatment": [
+      "Topical scabicides",
+      "Antihistamines",
+      "Oral medications"
+    ]
+  },
+  "Seborrheic Dermatitis": {
+    "description": "Seborrheic dermatitis is a common condition that causes scaly, red skin, often on the scalp.",
+    "symptoms": [
+      "Flaky, greasy scales",
+      "Red, inflamed skin",
+      "Itching"
+    ],
+    "treatment": [
+      "Shampoos with antifungal agents",
+      "Topical corticosteroids",
+      "Moisturizers"
+    ]
+  }
+}
